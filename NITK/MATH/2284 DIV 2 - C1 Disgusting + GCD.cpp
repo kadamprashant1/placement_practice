@@ -8,7 +8,7 @@ int main() {
     const int LIM = 200000;
     vector<bool> isPrime(LIM + 1, true);
     isPrime[0] = isPrime[1] = false;
-
+    // Sieve of Eratosthenes ancient method
     for (int i = 2; i * i <= LIM; ++i) {
         if (isPrime[i]) {
             for (int j = i * i; j <= LIM; j += i) {
